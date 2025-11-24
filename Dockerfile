@@ -1,0 +1,1 @@
+FROM mumujie/mumuainovel:latest
